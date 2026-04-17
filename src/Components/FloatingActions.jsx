@@ -24,7 +24,7 @@ const FloatingActions = () => {
     <>
       {/* WhatsApp Button */}
       <a
-        href="https://wa.me/923001234567" // apna number yahan
+        href="https://wa.me/923037400557" // apna number yahan
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-4 left-4 z-50 rounded-full bg-green-500 p-3 text-white shadow-lg transition-all duration-300 hover:bg-green-600 md:p-4"
